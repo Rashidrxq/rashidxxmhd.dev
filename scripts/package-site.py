@@ -8,7 +8,7 @@ output = root / 'dist'
 output.mkdir(exist_ok=True)
 web_files = ['index.html', 'robots.txt', 'sitemap.xml', 'glimpse.css', 'glimpse.js', 'favicon.svg', 'wall.json',
              'wall.txt', 'themes.json', 'github-snapshot.json', 'profile.js']
-web_dirs = ['assets', 'intros', 'site']
+web_dirs = ['assets', 'intros', 'site', 'profile']
 for name in web_files:
     copy2(root / name, output / name)
 for name in web_dirs:

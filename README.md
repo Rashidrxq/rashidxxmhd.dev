@@ -38,3 +38,7 @@ Open [the local portfolio](http://localhost:8767/). On Windows, you can start th
 3. Preview the changes locally, then commit the configuration and generated files together. A push to `main` triggers Vercel to run `python3 scripts/package-site.py` and publish `dist/`.
 
 The editor and code wall are adapted from [Pavan Joshi’s developer portfolio template](https://github.com/pavanjoshi914/dev-portfolio-template).
+
+## Search visibility
+
+The public [text profile](https://rashidxxmhd-dev.vercel.app/profile/) complements the interactive editor. Keep it synchronized with portfolio.config.json when updating projects. Run `python3 scripts/package-site.py` and `python3 scripts/test-seo.py` before release. In Google Search Console, add the production URL as a URL-prefix property, verify ownership using the provided HTML file (include it in the packaging list), submit sitemap.xml and inspect the three canonical URLs. Indexing is not guaranteed.

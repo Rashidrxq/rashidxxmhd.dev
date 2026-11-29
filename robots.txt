@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rashidxxmhd-dev.vercel.app/sitemap.xml

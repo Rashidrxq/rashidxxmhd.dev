@@ -29,6 +29,10 @@ class SEO(unittest.TestCase):
                 if route != "/profile/":
                     schema = json.loads(html.split('<script type="application/ld+json">')[1].split("</script>")[0])
                     self.assertEqual(schema["mainEntity"]["name"], "Muhammed Rashid P P")
+    def test_verification_files(self):
+        for name in ("google46556ef5a2f9f247.html", "google93c784f9a40c5fd6.html"):
+            with self.subTest(name=name):
+                self.assertEqual((ROOT/name).read_text(encoding="utf-8"), "google-site-verification: "+name)
     def test_discovery(self):
         robots = (ROOT/"robots.txt").read_text()
         self.assertIn("Sitemap: "+BASE+"/sitemap.xml", robots)

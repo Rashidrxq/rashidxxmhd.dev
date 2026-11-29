@@ -6,7 +6,7 @@ from zipfile import ZipFile, ZIP_DEFLATED
 root = Path(__file__).resolve().parents[1]
 output = root / 'dist'
 output.mkdir(exist_ok=True)
-web_files = ['index.html', 'google46556ef5a2f9f247.html', 'robots.txt', 'sitemap.xml', 'glimpse.css', 'glimpse.js', 'favicon.svg', 'wall.json',
+web_files = ['index.html', 'google46556ef5a2f9f247.html', 'google93c784f9a40c5fd6.html', 'robots.txt', 'sitemap.xml', 'glimpse.css', 'glimpse.js', 'favicon.svg', 'wall.json',
              'wall.txt', 'themes.json', 'github-snapshot.json', 'profile.js']
 web_dirs = ['assets', 'intros', 'site', 'profile']
 for name in web_files:
